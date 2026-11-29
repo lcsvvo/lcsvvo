@@ -27,7 +27,7 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 - 대규모 언어 모델(LLM) 기반 자연어처리 연구
 
-### BOAZ 27기 시각화, 분석 부문
+### BOAZ 27기 시각화, AI 부문
 
 [![BOAZ](https://img.shields.io/badge/BOAZ-27th%20Visualization%20%26%20Analysis-FFECA6?labelColor=5A5A5A)](https://www.bigdataboaz.com/)
 
