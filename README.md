@@ -70,7 +70,7 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 미국 의료패널조사(MEPS)를 활용한 의료행정 부담의 시간비용 추정 및 기존 의료비 중심 평가에 대한 추가 정보의 식별가치 분석
 
-`Python` `Survey Data Analysis` `Statistical Modeling` `Machine Learning`
+`Python` `Survey Data Analysis` `Statistical Modeling` `AI Modeling`
 
 ---
 
