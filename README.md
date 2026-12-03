@@ -76,11 +76,11 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 `Python` `Data Analysis` `NLP` `Information Retrieval` `Streamlit`
 
-### Search Result Quality AI · In Progress
+### [Search Result Quality AI](https://github.com/lcsvvo/Search-Result-Quality-AI)
 
-AI 기반 검색 보조 서비스 연구
+NLP 기반 검색 결과 품질 평가 및 저품질 콘텐츠 필터링 시스템 개발
 
-`Python` `NLP` `Information Retrieval`
+`Python` `NLP` `Information Retrieval` `Deep Learning` `FastAPI` `Chrome Extension`
 
 ---
 
