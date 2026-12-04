@@ -60,7 +60,7 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 *In Progress*
 
-미국 의료패널조사(MEPS)를 활용한 의료행정 부담의 시간비용 추정 및 기존 의료비 중심 평가에 대한 추가 정보의 식별가치 분석
+- 미국 의료패널조사(MEPS)를 활용한 의료행정 부담의 시간비용 추정 및 기존 의료비 중심 평가에 대한 추가 정보의 식별가치 분석
 
 `Python` `Survey Data Analysis` `Statistical Modeling` `AI Modeling`
 
@@ -68,7 +68,7 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 *In Progress*
 
-한국 상장기업의 재무·시장 데이터를 활용한 기업가치평가 및 주가·수익률 예측 연구
+- 한국 상장기업의 재무·시장 데이터를 활용한 기업가치평가 및 주가·수익률 예측 연구
 
 `Python` `Financial Data Analysis` `Financial Modeling`
 
@@ -76,19 +76,19 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 ### [KYHPS Anxiety Longitudinal](https://github.com/lcsvvo/KYHPS-Anxiety-Longitudinal)
 
-청소년의 스마트폰 이용, 수면, 스트레스와 불안의 관계를 개인 간 차이와 개인 내 변화로 나누어 분석
+- 청소년의 스마트폰 이용, 수면, 스트레스와 불안의 관계를 개인 간 차이와 개인 내 변화로 나누어 분석
 
 `Python` `pandas` `linearmodels` `statsmodels`
 
 ### [Isolated Youth Welfare Access AI](https://github.com/lcsvvo/Isolated-Youth-Welfare-Access-AI)
 
-고립·은둔 청년의 복지 접근성 분석과 일상어 기반 비대면 복지서비스 추천 모델 「반 걸음」 개발
+- 고립·은둔 청년의 복지 접근성 분석과 일상어 기반 비대면 복지서비스 추천 모델 「반 걸음」 개발
 
 `Python` `Data Analysis` `NLP` `Information Retrieval` `Streamlit`
 
 ### [Search Result Quality AI](https://github.com/lcsvvo/Search-Result-Quality-AI)
 
-NLP 기반 검색 결과 품질 평가 및 저품질 콘텐츠 필터링 시스템 개발
+- NLP 기반 검색 결과 품질 평가 및 저품질 콘텐츠 필터링 시스템 개발
 
 `Python` `NLP` `Information Retrieval` `Deep Learning` `FastAPI` `Chrome Extension`
 
