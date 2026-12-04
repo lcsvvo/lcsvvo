@@ -7,16 +7,12 @@ Undergraduate Student | Medical AI · Trustworthy AI
 - **Medical AI** — 의료, 임상 데이터 분석과 AI의 의료 현장 적용
 - **Trustworthy AI** — AI 예측의 신뢰성, 설명 가능성(XAI), 편향 및 안전성 검증
 
----
-
 ## Education
 
 🎓 Gachon University
 
 - B.S. in **Big Data Business Management**
 - Double Major in **Applied Statistics** and **Medical Industry Management**
-
----
 
 ## Experience
 
@@ -52,15 +48,11 @@ Undergraduate Student | Medical AI · Trustworthy AI
 - 제2대 빅데이터경영학과 학생회 Wa:y 학생회장 (2025.01 – 2025.12)
 - 제1대 빅데이터경영학과 학생회 ALL 총무팀장 (2024.03 – 2024.12)
 
----
-
 ## Awards
 
 ### 2026 한국경영과학회 추계학술대회 — 장려상 (경쟁 부문)
 
 - **수상 논문:** 시장수익률을 통제한 산업별 금리노출의 이질성에 관한 연구
-
----
 
 ## Ongoing Research
 
@@ -71,8 +63,6 @@ Undergraduate Student | Medical AI · Trustworthy AI
 미국 의료패널조사(MEPS)를 활용한 의료행정 부담의 시간비용 추정 및 기존 의료비 중심 평가에 대한 추가 정보의 식별가치 분석
 
 `Python` `Survey Data Analysis` `Statistical Modeling` `AI Modeling`
-
----
 
 ## Featured Projects
 
@@ -94,8 +84,6 @@ NLP 기반 검색 결과 품질 평가 및 저품질 콘텐츠 필터링 시스�
 
 `Python` `NLP` `Information Retrieval` `Deep Learning` `FastAPI` `Chrome Extension`
 
----
-
 ## Skills
 
 | Area | Tools |
@@ -107,8 +95,6 @@ NLP 기반 검색 결과 품질 평가 및 저품질 콘텐츠 필터링 시스�
 | NLP | Kiwi, TF-IDF, FastText, Sentence-Transformers |
 | Computer Vision | OpenCV, MediaPipe |
 | Visualization & Apps | Matplotlib, Seaborn, Tableau, QGIS, Figma, Streamlit |
-
----
 
 ## Contact
 
