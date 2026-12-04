@@ -64,6 +64,14 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 `Python` `Survey Data Analysis` `Statistical Modeling` `AI Modeling`
 
+### Valuation-Based Stock Prediction
+
+*In Progress*
+
+한국 상장기업의 재무·시장 데이터를 활용한 기업가치평가 및 주가·수익률 예측 연구
+
+`Python` `Financial Data Analysis` `Financial Modeling`
+
 ## Featured Projects
 
 ### [KYHPS Anxiety Longitudinal](https://github.com/lcsvvo/KYHPS-Anxiety-Longitudinal)
