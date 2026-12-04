@@ -64,7 +64,7 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 `Python` `Survey Data Analysis` `Statistical Modeling` `AI Modeling`
 
-### Valuation-Based Stock Prediction
+### Valuation Based Stock Prediction
 
 *In Progress*
 
