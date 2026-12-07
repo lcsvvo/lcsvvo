@@ -56,13 +56,13 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 ## Ongoing Research
 
-### Beyond the Bill
+### Medical Financial Hardship Detection
 
 *In Progress*
 
-미국 의료패널조사(MEPS)를 활용한 의료행정 부담의 시간비용 추정 및 기존 의료비 중심 평가에 대한 추가 정보의 식별가치 분석
+미국 의료패널조사(MEPS) 데이터를 활용한 의료행정시간·가족관계 기반 경제적 의료부담 식별 및 의료비 중심 평가의 사각지대 분석 연구
 
-`Python` `Survey Data Analysis` `Statistical Modeling` `AI Modeling`
+`Python` `Machine Learning` `Deep Learning` `XAI` `Healthcare ANalytics`
 
 ### Valuation Based Stock Prediction
 
