@@ -64,15 +64,15 @@ Undergraduate Student | Medical AI · Trustworthy AI
 
 `Python` `Machine Learning` `Deep Learning` `XAI` `Healthcare ANalytics`
 
-### Valuation Based Stock Prediction
-
-*In Progress*
-
-한국 상장기업의 재무·시장 데이터를 활용한 기업가치평가 및 주가·수익률 예측 연구
-
-`Python` `Financial Data Analysis` `Financial Modeling`
-
 ## Featured Projects
+
+### [Valution Based Stock Prediction](https://github.com/lcsvvo/Valution-Based-Stock-Prediction)
+
+한국 상장기업의 공시 시점을 반영한 상대가치평가, 수익률 순위 예측, 모의투자 검증
+
+`Python` `pandas` `DuckDB` `Streamlit`
+
+[Streamlit 대시보드](https://value-quest.streamlit.app/)
 
 ### [KYHPS Anxiety Longitudinal](https://github.com/lcsvvo/KYHPS-Anxiety-Longitudinal)
 
@@ -85,12 +85,6 @@ Undergraduate Student | Medical AI · Trustworthy AI
 고립·은둔 청년의 복지 접근성 분석과 일상어 기반 비대면 복지서비스 추천 모델 「반 걸음」 개발
 
 `Python` `Data Analysis` `NLP` `Information Retrieval` `Streamlit`
-
-### [Search Result Quality AI](https://github.com/lcsvvo/Search-Result-Quality-AI)
-
-NLP 기반 검색 결과 품질 평가 및 저품질 콘텐츠 필터링 시스템 개발
-
-`Python` `NLP` `Information Retrieval` `Deep Learning` `FastAPI` `Chrome Extension`
 
 ## Skills
 
